@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeWeb for Kids | Is the WWW Safe?</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific styles for index.html */
+        .hero {
+            height: calc(100vh - 80px);
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--secondary-white);
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1a365d 50%, #0d274d 100%);
+            background-size: 200% 200%;
+            animation: floatBackground 10s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative shapes for background */
+        .shape {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 50%;
+        }
+        .shape-1 { width: 300px; height: 300px; top: -100px; left: -100px; }
+        .shape-2 { width: 500px; height: 500px; bottom: -200px; right: -100px; }
+        .shape-3 { width: 200px; height: 200px; top: 40%; left: 20%; }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            color: var(--secondary-white);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: rgba(255,255,255,0.8);
+        }
+
+        .hero .btn {
+            animation: pulse 2s infinite;
+        }
+
+        .stat-teaser {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 30px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .stat-box {
+            flex: 1;
+            min-width: 200px;
+            background: var(--primary-navy);
+            color: white;
+            padding: 40px 20px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: var(--transition);
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(10, 22, 40, 0.2);
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            font-family: 'Poppins', sans-serif;
+            color: var(--accent-blue);
+            margin-bottom: 10px;
+        }
+
+        .stat-text {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">&#128274;</span> SafeWeb for Kids
+                </a>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="introduction.html">Introduction</a></li>
+                <li><a href="discussion.html">Discussion</a></li>
+                <li><a href="statistics.html">Statistics</a></li>
+                <li><a href="safety-tips.html">Safety Tips</a></li>
+                <li><a href="conclusion.html">Conclusion</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="biography.html">Bio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="hero-content">
+                <h1>Is the World Wide Web a Safe Place for Children?</h1>
+                <p>Exploring the digital landscape, the hidden dangers, and how we can protect the next generation online.</p>
+                <a href="introduction.html" class="btn">Discover the Truth</a>
+            </div>
+        </section>
+
+        <section class="section" id="overview">
+            <div class="container">
+                <div class="text-center max-w-800 mx-auto mb-50">
+                    <h2>Understanding the Digital World</h2>
+                    <p class="font-size-md text-light">The internet is a vast ocean of knowledge and connectivity, but it is also fraught with hidden currents. Children today are digital natives, growing up with smartphones and social media. But navigating this space without guidance can lead to serious consequences. Our mission is to analyze these risks and provide actionable insights.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">&#9888;</div>
+                        <h3>Online Threats</h3>
+                        <p>From cyberbullying to predatory behavior, the web has dark corners. Learn about the most common threats children face while playing games or browsing social networks.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">&#128104;&#8205;&#128105;&#8205;&#128103;&#8205;&#128102;</div>
+                        <h3>Parental Controls</h3>
+                        <p>Discover effective monitoring tools and content filtering strategies that empower parents to create a secure digital environment for their families.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">&#128218;</div>
+                        <h3>Digital Literacy</h3>
+                        <p>Education is the best defense. Equipping children with the critical thinking skills to identify secure websites, recognize phishing, and protect their privacy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-grey">
+            <div class="container">
+                <div class="text-center">
+                    <h2>The Reality in Numbers</h2>
+                    <p>Statistics that highlight the urgency of online child safety.</p>
+                </div>
+                
+                <div class="stat-teaser">
+                    <div class="stat-box">
+                        <div class="stat-number">72%</div>
+                        <div class="stat-text">Of children encounter inappropriate content online by age 11.</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">60%</div>
+                        <div class="stat-text">Of teens have witnessed or experienced cyberbullying.</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">45%</div>
+                        <div class="stat-text">Of parents struggle to monitor their child's online activity.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>About SafeWeb</h3>
+                    <p>A dedicated educational resource analyzing the safety of the World Wide Web for children. Designed to inform, educate, and protect.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="introduction.html">Introduction</a></li>
+                        <li><a href="discussion.html">Discussion</a></li>
+                        <li><a href="statistics.html">Statistics & Data</a></li>
+                        <li><a href="safety-tips.html">Safety Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Feedback Form</a></li>
+                        <li>Email: info@safewebkids.edu</li>
+                        <li>University Assignment Project</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 SafeWeb for Kids. Educational Purpose Only.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

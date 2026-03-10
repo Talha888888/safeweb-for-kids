@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeWeb for Kids | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body class="bg-grey">
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-icon">&#128274;</span> SafeWeb for Kids
+                </a>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="introduction.html">Introduction</a></li>
+                <li><a href="discussion.html">Discussion</a></li>
+                <li><a href="statistics.html">Statistics</a></li>
+                <li><a href="safety-tips.html">Safety Tips</a></li>
+                <li><a href="conclusion.html">Conclusion</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="biography.html">Bio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="text-center mb-50">
+                    <h1>Get In Touch</h1>
+                    <p class="font-size-lg text-light">We value your feedback on this educational project.</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Contact Details</h2>
+                        <p class="mb-40 color-light-trans">Fill out the form to leave feedback on the website, or reach out directly using the information below.</p>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">&#128231;</div>
+                            <div>
+                                <strong class="d-block">Email</strong>
+                                <span>student@university.edu</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">&#127970;</div>
+                            <div>
+                                <strong class="d-block">Department</strong>
+                                <span>Computer Science Faculty</span>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">&#128205;</div>
+                            <div>
+                                <strong class="d-block">Location</strong>
+                                <span>Tech Campus, Building A</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h2>Feedback Form</h2>
+                        <form action="#" method="GET" id="feedbackForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" class="form-input" required>
+                                <label for="name" class="form-label">Full Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="studentid" name="studentid" class="form-input" pattern="[a-zA-Z0-9]{5,10}">
+                                <label for="studentid" class="form-label">Student ID / Affiliation (Optional)</label>
+                            </div>
+                            
+                            <div class="mb-15 text-light">Rate the website design:</div>
+                            <div class="star-rating">
+                                <input type="radio" id="star5" name="rating" value="5" required />
+                                <label for="star5" title="5 stars">&#9733;</label>
+                                <input type="radio" id="star4" name="rating" value="4" />
+                                <label for="star4" title="4 stars">&#9733;</label>
+                                <input type="radio" id="star3" name="rating" value="3" />
+                                <label for="star3" title="3 stars">&#9733;</label>
+                                <input type="radio" id="star2" name="rating" value="2" />
+                                <label for="star2" title="2 stars">&#9733;</label>
+                                <input type="radio" id="star1" name="rating" value="1" />
+                                <label for="star1" title="1 star">&#9733;</label>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" name="message" class="form-textarea" required></textarea>
+                                <label for="message" class="form-label">Your Message</label>
+                            </div>
+                            
+                            <button type="submit" class="btn" class="w-full">Send Feedback</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>About SafeWeb</h3>
+                    <p>A dedicated educational resource analyzing the safety of the World Wide Web for children. Designed to inform, educate, and protect.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="introduction.html">Introduction</a></li>
+                        <li><a href="discussion.html">Discussion</a></li>
+                        <li><a href="statistics.html">Statistics & Data</a></li>
+                        <li><a href="safety-tips.html">Safety Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Feedback Form</a></li>
+                        <li>Email: info@safewebkids.edu</li>
+                        <li>University Assignment Project</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 SafeWeb for Kids. Educational Purpose Only.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
